@@ -170,5 +170,5 @@ create policy images_delete on storage.objects for delete to authenticated using
 -- =====================================================================
 -- المدير الأول: غيّر الإيميل لإيميلك (بحروف صغيرة) ثم شغّل الملف
 -- =====================================================================
-insert into public.staff (email, is_admin) values ('YOUR_EMAIL@example.com', true)
+insert into public.staff (email, is_admin) values ('asemhamd2011@gmail.com', true)
 on conflict (email) do update set is_admin = true;
